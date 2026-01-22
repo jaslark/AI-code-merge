@@ -21,7 +21,7 @@ AI Code Merge is a tool for concatenating codebases and preparing them for input
 
 2. Clone the repository:
    ```
-   git clone https://github.com/yourusername/ai-code-merge.git
+   git clone https://github.com/jaslark/AI-code-merge.git
    cd ai-code-merge
    ```
 
@@ -67,11 +67,3 @@ Features:
 - Customize exclude patterns
 - Choose output file location
 - Process the folder and generate output
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Support
-
-For issues or questions, please file an issue on the GitHub repository.
